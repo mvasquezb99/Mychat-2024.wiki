@@ -1,18 +1,41 @@
 # Mychat-2024 Wiki
+Por: Emanuel Patiño, Miguel Vásquez & Tomás Pineda
 
 Esta wiki se utilizara para mantener control de los hitos y objetivos a lo largo del las dos semanas que tenemos para desarrollar el proyecto.
 
+##Introducción
+
+  En el contexto actual de la tecnología de la información, la comunicación en tiempo real entre usuarios es esencial. Este proyecto desarrolló una aplicación de chat utilizando el modelo cliente/servidor, donde se implementó un protocolo de capa de aplicación que facilitó la interacción entre múltiples clientes a través de un servidor central. La aplicación de chat es capaz de gestionar la comunicación en tiempo real, permitiendo que los usuarios envíen y reciban mensajes de manera eficiente y efectiva. A través de este desarrollo, se abordó el diseño y la implementación de aplicaciones concurrentes en red. Para ello, se empleó la API Sockets, lo que permitió establecer un protocolo de comunicaciones que facilitó la interacción entre la aplicación cliente y la aplicación servidor.
+
 ## Objetivos del proyecto
 
-- Desarrollar una aplicacion de chat cliente/servidor: Los estudiantes implementaran tanto el lado del cliente como el del servidor, utilizando un protocolo de comunicacion disenado espec camente para este proyecto.
-- Implementar un protocolo de capa de aplicacion: Se espera que los estudiantes diseñen y desarrollen un protocolo que permita la transmision de mensajes de texto entre el cliente y el servidor. Este protocolo debe ser robusto y facil de extender para futuras funcionalidades.
-- Utilizar la API de sockets: La comunicacion entre el cliente y el servidor se llevara a cabo utilizando sockets, permitiendo el envio y recepción de datos de forma efectiva.
-- Soportar multiples conexiones concurrentes: El servidor debe ser capaz de manejar multiples conexiones de clientes al mismo tiempo, permitiendo que diferentes pares de clientes se comuniquen simultáneamente sin interferencias.
+- Desarrollamos una aplicación de chat cliente/servidor, implementando tanto el lado del cliente como el del servidor, utilizando un protocolo de comunicación diseñado específicamente para este proyecto.
+
+- Implementamos un protocolo de capa de aplicación que permitió la transmisión de mensajes de texto entre el cliente y el servidor. Este protocolo es robusto y fácil de extender para futuras funcionalidades.
+
+- Utilizamos la API de sockets para llevar a cabo la comunicación entre el cliente y el servidor, permitiendo el envío y recepción de datos de manera efectiva.
+
+- Diseñamos el servidor para soportar múltiples conexiones concurrentes, permitiendo que diferentes clientes se comuniquen simultáneamente sin interferencias.
 
 ## Detalles de implementación
 A continuacion, se detallan algunos aspectos que se deben considerar para la realizacion de su proyecto.
 
-- La aplicacion cliente puede ser escrita en el lenguaje de preferencia del grupo que soporte la API sockets, tal como: Python 3.X, Java, C, C++, C#, Go, etc.
+- La aplicacion fue escrita en el lenguaje C, C++, C#, Go, etc.
 - Se debe utilizar la API de Berkeley.
 - La aplicacion servidor se debe desplegar y ejecutar en un servidor en la nube. Para esto, utilice la cuenta de AWS Academy.
-- Para documentar el diseno e implementación de su solucion, por favor utilice herramientas como UML o cualquier otra con el n de ilustrar las funcionalidades y como el funcionamiento de este.
+
+## UML
+
+## Maquina de estado finito
+
+## TCP vs UDP
+
+## Aspectos logrados y No logrados
+
+## Conclusiones
+
+## Referencias
+
+https://beej.us/guide/bgnet/
+
+https://www.geeksforgeeks.org/tcp-server-client-implementation-in-c/
