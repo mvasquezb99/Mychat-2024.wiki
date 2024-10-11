@@ -28,6 +28,10 @@ A continuación, se detallan algunos aspectos que se deben considerar para la re
 
 ## Maquina de estado finito
 
+MEF del cliente: [MEF Cliente.pdf](https://github.com/user-attachments/files/17346011/MEF.Cliente.pdf)
+MEF del servidor: [MEF Servidor.pdf](https://github.com/user-attachments/files/17346013/MEF.Servidor.pdf)
+
+
 ## TCP vs UDP
    Primeramente debemos que ponernos en un contexto de que es cada uno y donde funcionan, el debate se presenta ya que son los protocolos de capa de transporte que gestionará la transmisión de datos entre la aplicación. Por un lado TCP es un protocolo orientado a la conexión, que establece una conexión estable entre dos puntos antes de transmitir datos. Proporciona entrega garantizada, orden de los datos y corrección de errores. Esto lo hace adecuado para aplicaciones donde la fiabilidad es crítica. En contraparte UDP no es orientado a la conexión, implemente envía datagramas sin asegurarse de que lleguen a su destino o en el orden correcto. Es más rápido pero no garantiza la entrega de los datos, siendo útil en aplicaciones donde la pérdida ocasional de paquetes es aceptable (Ejemplos claros los video juegos o plataformas de video en vivo). 
 
